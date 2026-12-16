@@ -1,0 +1,33 @@
+# Keil build output (keep the verified release HEX only)
+/OBJ/*
+!/OBJ/CMSIS_DAP_LINK.hex
+
+# Keil per-user and generated files
+/USER/*.uvoptx
+/USER/*.uvguix.*
+/USER/*.map
+/USER/*.lst
+/USER/*.BAT
+/USER/*.dep
+/USER/*.scvd
+/USER/JLinkLog.txt
+/USER/JLinkSettings.ini
+
+# Generic compiler and editor output
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.lst
+*.lnp
+*.htm
+*.iex
+*.__i
+*._ia
+*.Bak
+*.bak
+*.tmp
+*.log
+.vs/
+.vscode/

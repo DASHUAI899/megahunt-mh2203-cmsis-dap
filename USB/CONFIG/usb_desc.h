@@ -1,0 +1,20 @@
+#ifndef __USB_DESC_H
+#define __USB_DESC_H
+
+#include <stdint.h>
+
+#define USB_DEVICE_DESCRIPTOR_TYPE        0x01
+#define USB_CONFIGURATION_DESCRIPTOR_TYPE 0x02
+#define USB_STRING_DESCRIPTOR_TYPE        0x03
+#define USB_INTERFACE_DESCRIPTOR_TYPE     0x04
+#define USB_ENDPOINT_DESCRIPTOR_TYPE      0x05
+
+#define CMSIS_DAP_SIZ_DEVICE_DESC       18
+#define CMSIS_DAP_SIZ_CONFIG_DESC      107
+#define CMSIS_DAP_SIZ_REPORT_DESC       27
+#define CMSIS_DAP_OFF_HID_DESC          18
+#define CMSIS_DAP_SIZ_HID_DESC           9
+#define HID_DESCRIPTOR_TYPE             0x21
+
+
+#endif
